@@ -22,7 +22,7 @@ const wordVariant = {
 };
 
 const heroHighlights = [
-  { value: "5+ years", label: "Production data platforms" },
+  { value: "5 years", label: "Production data platforms" },
   { value: "Batch + Real time", label: "Enterprise-scale pipelines" },
   { value: "AI-assisted", label: "Faster, smarter delivery" },
 ];
