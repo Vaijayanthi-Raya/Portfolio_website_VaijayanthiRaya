@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: auto; /* Lenis handles smooth scroll, avoid double-smoothing */
+  overflow-x: clip;
+}
+
+body {
+  background-color: #0B0F14;
+  color: #E9ECF1;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #4FD8C4;
+  color: #0B0F14;
+}
+
+.section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-inline: 80px;
+}
+@media (max-width: 1100px) {
+  .section {
+    padding-inline: 48px;
+  }
+}
+@media (max-width: 900px) {
+  .section {
+    padding-inline: 28px;
+  }
+}
+
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.marquee-track {
+  animation: marquee-left 32s linear infinite;
+}
+.marquee-track-reverse {
+  animation: marquee-right 32s linear infinite;
+}
+.marquee-row:hover .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .marquee-track-reverse {
+    animation: none;
+  }
+}
+
+@keyframes hero-shimmer {
+  from { background-position: 0% center; }
+  to { background-position: 200% center; }
+}
+
+.text-shimmer {
+  display: inline-block;
+  background-image: linear-gradient(90deg, #4FD8C4, #B39DFA, #4FD8C4);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: hero-shimmer 5s linear infinite;
+  line-height: 1.25;
+  padding-bottom: 0.1em;
+}
