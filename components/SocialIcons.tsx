@@ -6,7 +6,7 @@ import HoverLinks from "./HoverLinks";
 
 export default function SocialIcons() {
   return (
-    <div className="fixed bottom-7 left-8 z-[100] hidden flex-col gap-2.5 sm:flex">
+    <div className="fixed bottom-7 left-8 z-[100] hidden flex-col items-center gap-4 sm:flex">
       <HoverLinks href={contact.linkedin} label="LinkedIn">
         <Linkedin size={18} />
       </HoverLinks>

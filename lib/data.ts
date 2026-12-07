@@ -177,7 +177,7 @@ export const education = [
 ] as const;
 
 export const contact = {
-  email: "rvaijayanthi12@outlook.com",
+  email: "vraya.gmu12@gmail.com",
   linkedin: "https://linkedin.com/in/vaijayanthi-raya/",
   github: "https://github.com/Vaijayanthi-Raya",
 };
