@@ -65,7 +65,7 @@ export default function Landing() {
               transition={{ duration: 0.5, delay: 0.52 }}
               className="mt-7 text-lg font-medium text-teal md:text-xl"
             >
-              Data Engineer / Senior Data Engineer
+              Data Engineer | Distributed Systems &amp; Data Architecture | Python, SQL, Spark, Kafka
             </motion.p>
 
             <motion.p
